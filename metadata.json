@@ -1,0 +1,162 @@
+{
+  "name": "Hover Text Reveal",
+  "slug": "hover-text-reveal",
+  "version": 1,
+  "description": "A row of phrases where hovering one expands a stagger-typed paragraph beside it \u2014 the kind of FAQ heading-list interaction premium SaaS sites use.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "hover",
+    "reveal",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/hover-text-reveal.png",
+  "install": {
+    "package": "@crazygl/hero-hover-text-reveal"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Items",
+        "fields": [
+          {
+            "id": "item1Title",
+            "label": "Item 1 title",
+            "type": "text",
+            "default": "What we do"
+          },
+          {
+            "id": "item1Body",
+            "label": "Item 1 body",
+            "type": "textarea",
+            "default": "We design and build motion-rich product experiences end to end \u2014 strategy through ship."
+          },
+          {
+            "id": "item2Title",
+            "label": "Item 2 title",
+            "type": "text",
+            "default": "Who we work with"
+          },
+          {
+            "id": "item2Body",
+            "label": "Item 2 body",
+            "type": "textarea",
+            "default": "Founders, brand teams, and growth-stage product orgs that want their landing page to feel inevitable."
+          },
+          {
+            "id": "item3Title",
+            "label": "Item 3 title",
+            "type": "text",
+            "default": "How long it takes"
+          },
+          {
+            "id": "item3Body",
+            "label": "Item 3 body",
+            "type": "textarea",
+            "default": "Most launches ship in 4\u20136 weeks from kickoff. Rush schedules available for the right shape of work."
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "fields": [
+          {
+            "id": "titleColor",
+            "label": "Title colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "bodyColor",
+            "label": "Body colour",
+            "type": "color",
+            "default": "#9aa1ad"
+          },
+          {
+            "id": "accentColor",
+            "label": "Active title",
+            "type": "color",
+            "default": "#5b8def"
+          },
+          {
+            "id": "titleSize",
+            "label": "Title size (px)",
+            "type": "slider",
+            "default": 36,
+            "min": 14,
+            "max": 96,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "bodySize",
+            "label": "Body size (px)",
+            "type": "slider",
+            "default": 18,
+            "min": 12,
+            "max": 32,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Inter"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Title weight",
+            "type": "slider",
+            "default": 700,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

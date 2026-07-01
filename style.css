@@ -1,0 +1,7 @@
+crazygl-hero[data-crazygl="hover-text-reveal"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 48px 64px; }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-wrap { display: flex; flex-direction: column; gap: 10px; max-width: 780px; width: 100%; }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-row { padding: 18px 24px; border-radius: 14px; cursor: pointer; transition: background 240ms; background: rgba(255,255,255,0.02); }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-row.is-active { background: rgba(255,255,255,0.06); }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-title { line-height: 1.1; letter-spacing: -0.01em; transition: color 220ms; }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-body { max-height: 0; overflow: hidden; opacity: 0; line-height: 1.5; transition: max-height 380ms cubic-bezier(0.22, 1, 0.36, 1), opacity 280ms 80ms, margin-top 380ms; margin-top: 0; }
+crazygl-hero[data-crazygl="hover-text-reveal"] .crazygl-htr2-row.is-active .crazygl-htr2-body { max-height: 240px; opacity: 1; margin-top: 10px; }
